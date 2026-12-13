@@ -246,3 +246,7 @@ footer .links a:hover { color: var(--ink); }
 .phone-row img { display: block; width: 100%; height: auto; border-radius: 30px; border: 6px solid #15171c; box-shadow: 0 24px 40px -24px rgb(0 0 0 / .45); }
 .phone-row figcaption { font-size: 13px; color: var(--ink-3); margin-top: 12px; text-align: center; }
 @media (max-width: 760px) { .bento { grid-template-columns: 1fr; } .phone-row figure { flex-basis: 170px; } }
+
+/* Live app inside the drawn phone: the iframe is exactly one phone screen, scaled down */
+.lp-app { position: absolute; inset: calc(44px * var(--s)) 0 0 0; overflow: hidden; background: #fff; }
+.lp-app iframe { position: absolute; left: 0; top: 0; width: 390px; height: 800px; border: 0; display: block; transform: scale(var(--s)); transform-origin: 0 0; }
