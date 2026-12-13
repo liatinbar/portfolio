@@ -250,3 +250,11 @@ footer .links a:hover { color: var(--ink); }
 /* Live app inside the drawn phone: the iframe is exactly one phone screen, scaled down */
 .lp-app { position: absolute; inset: 0; overflow: hidden; background: #fff; }
 .lp-app iframe { position: absolute; left: 0; top: 0; width: 390px; height: 844px; border: 0; display: block; transform: scale(var(--s)); transform-origin: 0 0; }
+
+/* Match | Me: pointer from the original version to the second one */
+.next-version { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
+.next-version span { display: inline-block; font-size: 20px; color: var(--accent); }
+.next-version:hover { color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { .next-version span { animation: nv-bob 1.6s ease-in-out infinite; } }
+@keyframes nv-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+.next-version { display: block; } .next-version span { margin-left: 6px; vertical-align: -1px; }
