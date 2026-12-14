@@ -268,3 +268,4 @@ footer .links a:hover { color: var(--ink); }
 .next-version span, .next-version .nw span { animation: none !important; }
 .next-version.top-pointer { margin-top: 12px; }
 .next-version .nw span { margin-left: 6px; }
+.next-version .nw span { margin-left: 1px; }
