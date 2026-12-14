@@ -266,3 +266,4 @@ footer .links a:hover { color: var(--ink); }
 /* pointer: black text, still purple arrow, no motion */
 .next-version, .next-version:hover { color: var(--ink); }
 .next-version span, .next-version .nw span { animation: none !important; }
+.next-version.top-pointer { margin-top: 12px; }
