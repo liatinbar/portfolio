@@ -61,7 +61,7 @@
     .word, .word span { -webkit-background-clip: text; background-clip: text; color: transparent; background-size: 300% 100%; background-repeat: no-repeat; animation: gloss 3.6s ease-in-out infinite; }
     .word { background-image: linear-gradient(100deg, var(--ink) 0 42%, #8f93a3 47%, #ffffff 50%, #8f93a3 53%, var(--ink) 58% 100%); }
     .word span { background-image: linear-gradient(100deg, var(--accent) 0 42%, #a9a4ff 47%, #ffffff 50%, #a9a4ff 53%, var(--accent) 58% 100%); background-attachment: scroll; }
-    @keyframes gloss { 0%, 35% { background-position: 100% 0; } 85%, 100% { background-position: 0% 0; } }
+    @keyframes gloss { 0% { background-position: 100% 0; } 40%, 100% { background-position: 0% 0; } }
   }
   .intro-sub { position: absolute; left: 32px; right: 32px; bottom: 32px; display: flex; justify-content: space-between; font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
   .scroll-cue { display: inline-flex; gap: 8px; align-items: center; }
