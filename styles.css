@@ -263,3 +263,6 @@ footer .links a:hover { color: var(--ink); }
 .next-version .nw { white-space: nowrap; margin: 0; color: inherit; font-size: inherit; animation: none; }
 .next-version .nw span { color: var(--accent); font-size: 20px; margin-left: 14px; }
 @media (prefers-reduced-motion: no-preference) { .next-version .nw span { animation: nv-bob 1.6s ease-in-out infinite; } }
+/* pointer: black text, still purple arrow, no motion */
+.next-version, .next-version:hover { color: var(--ink); }
+.next-version span, .next-version .nw span { animation: none !important; }
