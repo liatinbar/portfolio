@@ -390,6 +390,18 @@ form.addEventListener('submit', async (e) => {
       ry(-26 + (e.clientX / innerWidth - .5) * 16);
       rx(8 - (e.clientY / innerHeight - .5) * 10);
     });
+  } else {
+    // Phones and tablets: no mouse, so the wordmark sways gently on its own, the same range as on desktop
+    gsap.set(tilt, { rotationY: -26, rotationX: 8 });
+    gsap.timeline({ repeat: -1, yoyo: true, defaults: { ease: 'sine.inOut' } })
+      .to(tilt, { rotationY: -34, rotationX: 11, duration: 2.6 })
+      .to(tilt, { rotationY: -18, rotationX: 5, duration: 3.2 });
+    // where the phone shares its tilt without asking (most Android browsers), follow it instead
+    addEventListener('deviceorientation', e => {
+      if (e.gamma == null) return;
+      gsap.killTweensOf(tilt);
+      gsap.to(tilt, { rotationY: -26 + Math.max(-1, Math.min(1, e.gamma / 30)) * 8, rotationX: 8 - Math.max(-1, Math.min(1, (e.beta - 45) / 30)) * 5, duration: 0.6, ease: 'power3.out', overwrite: true });
+    });
   }
   gsap.from('.word', { yPercent: 30, opacity: 0, duration: 1.2, ease: 'expo.out' });
   const brand = document.querySelector('.top .brand');
