@@ -259,3 +259,7 @@ footer .links a:hover { color: var(--ink); }
 @keyframes nv-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
 .next-version { display: block; } .next-version span { margin-left: 6px; vertical-align: -1px; }
 .next-version { margin-top: 56px; } .next-version span { margin-left: 14px; }
+.next-version.top-pointer { margin-top: 28px; }
+.next-version .nw { white-space: nowrap; margin: 0; color: inherit; font-size: inherit; animation: none; }
+.next-version .nw span { color: var(--accent); font-size: 20px; margin-left: 14px; }
+@media (prefers-reduced-motion: no-preference) { .next-version .nw span { animation: nv-bob 1.6s ease-in-out infinite; } }
