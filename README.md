@@ -1,6 +1,6 @@
 # Liat Inbar Reis · Product Designer
 
-**A product-minded designer who builds: from UX strategy to design and AI-powered prototyping, taking ideas from concept to working products.**
+**A product designer who builds: from UX strategy to design and AI-powered prototyping, turning ideas into fully functional products.**
 
 **▶ Visit the portfolio:** https://liatinbar.github.io/portfolio/
 
