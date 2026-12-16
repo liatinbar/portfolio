@@ -220,6 +220,14 @@ footer .links a:hover { color: var(--ink); }
 @media (max-width: 760px) { .laptop { --s: .24; padding: 8px 8px 10px; } .lt-base { width: calc(1280px * var(--s) + 40px); margin: 0 -12px; } }
 @media (min-width: 1000px) { .laptop { --s: .46; } .laptop-show .ph-fig { padding: 0 22px; } }
 
+/* On phones, demos with a mobile layout swap the laptop for a phone (app renders at 390×780) */
+@media (max-width: 760px) {
+  .phone-on-mobile .laptop { --s: .72; width: calc(390px * var(--s) + 16px); padding: 8px; border-radius: 36px; }
+  .phone-on-mobile .lt-screen { width: calc(390px * var(--s)); height: calc(780px * var(--s)); border-radius: 28px; }
+  .phone-on-mobile .lt-screen iframe { width: 390px; height: 780px; }
+  .phone-on-mobile .lt-base { display: none; }
+}
+
 /* Deliverable cards (case studies) */
 .deliv { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .deliv article { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
