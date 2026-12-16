@@ -12,7 +12,7 @@
 | **Making Knowledge Accessible** | A knowledge base app for customer service teams | [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
 | **Layers** | A collaborative project management platform | [Case study](https://liatinbar.github.io/portfolio/work/layers.html) · [Demo](https://liatinbar.github.io/layers/) · [Repo](https://github.com/liatinbar/layers) |
 | **CoFFeeNet** | A peer-to-peer coffee marketplace for Tel Aviv | [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) · [Demo](https://liatinbar.github.io/coffeenet/) · [Repo](https://github.com/liatinbar/coffeenet) |
-| **Match \| Me** | A closet organizer, outfit planner and personal stylist | [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) · [Demo](https://liatinbar.github.io/matchme/) · [Repo](https://github.com/liatinbar/matchme) |
+| **Match \| Me** | A closet organizer, outfit planner and personal stylist | [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) · [Demo](https://liatinbar.github.io/matchme/v2/) · [Repo](https://github.com/liatinbar/matchme) |
 | **Tokyo Is Yours** | The first original Hebrew guidebook to Tokyo, plus its brand, website and shop | [Case study](https://liatinbar.github.io/portfolio/work/tokyo.html) |
 | **Branding Side Projects** | Brand identities and visual design | [Case study](https://liatinbar.github.io/portfolio/work/branding.html) |
 
