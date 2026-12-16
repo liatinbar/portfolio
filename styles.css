@@ -217,7 +217,7 @@ footer .links a:hover { color: var(--ink); }
 .lt-base { width: calc(1280px * var(--s) + 90px); height: 14px; margin: 0 -31px; background: linear-gradient(#d6d6da, #a9a9ae); border-radius: 0 0 14px 14px; position: relative; }
 .lt-base::before { content: ""; position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 90px; height: 6px; background: #8e8e93; border-radius: 0 0 8px 8px; }
 @media (min-width: 1000px) { .laptop-show { flex-wrap: nowrap; padding: 48px 32px; } .laptop-show .side { max-width: 320px; } .laptop-show .side .actions { flex-wrap: nowrap; gap: 8px; } .laptop-show .side .btn { padding: 0 14px; font-size: 14px; } }
-@media (max-width: 760px) { .laptop { --s: .24; padding: 8px 8px 10px; } .lt-base { width: calc(1280px * var(--s) + 40px); margin: 0 -12px; } }
+@media (max-width: 760px) { .laptop { --s: .24; width: calc(1280px * var(--s) + 16px); padding: 8px 8px 10px; } .lt-base { width: calc(1280px * var(--s) + 40px); margin: 0 -12px; } }
 @media (min-width: 1000px) { .laptop { --s: .46; } .laptop-show .ph-fig { padding: 0 22px; } }
 
 /* On phones, demos with a mobile layout swap the laptop for a phone (app renders at 390×780) */
