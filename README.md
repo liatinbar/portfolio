@@ -8,13 +8,13 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **wecom online** | A mobile operator's customer journey redesigned and built as one online experience | [Case study](https://liatinbar.github.io/portfolio/work/wecom.html) · [Demo](https://liatinbar.github.io/wecom-demo/) · [Repo](https://github.com/liatinbar/wecom-demo) |
-| **Making Knowledge Accessible** | A knowledge base app for customer service teams | [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
-| **Layers** | A collaborative project management platform | [Case study](https://liatinbar.github.io/portfolio/work/layers.html) · [Demo](https://liatinbar.github.io/layers/) · [Repo](https://github.com/liatinbar/layers) |
-| **CoFFeeNet** | A peer-to-peer coffee marketplace for Tel Aviv | [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) · [Demo](https://liatinbar.github.io/coffeenet/) · [Repo](https://github.com/liatinbar/coffeenet) |
-| **Match \| Me** | A closet organizer, outfit planner and personal stylist | [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) · [Demo](https://liatinbar.github.io/matchme/v2/) · [Repo](https://github.com/liatinbar/matchme) |
-| **Tokyo Is Yours** | The first original Hebrew guidebook to Tokyo, plus its brand, website and shop | [Case study](https://liatinbar.github.io/portfolio/work/tokyo.html) |
-| **Branding Side Projects** | Brand identities and visual design | [Case study](https://liatinbar.github.io/portfolio/work/branding.html) |
+| **wecom online** | A mobile operator's customer journey, redesigned and developed — from onboarding and SIM/eSIM activation to account management and online shopping. | [Case study](https://liatinbar.github.io/portfolio/work/wecom.html) · [Demo](https://liatinbar.github.io/wecom-demo/) · [Repo](https://github.com/liatinbar/wecom-demo) |
+| **Making Knowledge Accessible** | An AI-powered knowledge platform that streamlines internal service processes and improves customer experience. | [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
+| **Layers** | A collaborative project management platform. | [Case study](https://liatinbar.github.io/portfolio/work/layers.html) · [Demo](https://liatinbar.github.io/layers/) · [Repo](https://github.com/liatinbar/layers) |
+| **CoFFeeNet** | A mobile app featuring a peer-to-peer coffee marketplace for coffee lovers. | [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) · [Demo](https://liatinbar.github.io/coffeenet/) · [Repo](https://github.com/liatinbar/coffeenet) |
+| **Match \| Me** | A mobile app for closet organization, outfit planning and personal styling. | [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) · [Demo](https://liatinbar.github.io/matchme/v2/) · [Repo](https://github.com/liatinbar/matchme) |
+| **Tokyo Is Yours** | The first original Hebrew guidebook to Tokyo, plus its brand, website and shop. | [Case study](https://liatinbar.github.io/portfolio/work/tokyo.html) |
+| **Branding Side Projects** | Brand identities and visual design. | [Case study](https://liatinbar.github.io/portfolio/work/branding.html) |
 
 ## How I work
 
